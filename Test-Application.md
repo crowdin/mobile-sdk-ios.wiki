@@ -45,11 +45,12 @@ Here you can see some of the application's screenshots:
 
 To open the language setting screen you should tap on the gear icon at bottom of the main screen.
 On this screen you can see all available localizations from the Crowdin server, supported by the current project. By clicking on items you can switch between different localizations in the app. 
-
-![](https://i.imgur.com/NbHpTnt.png)
+| | |
+| :-: | :-: | 
+| ![](https://i.imgur.com/0rngrDa.png)| ![](https://i.imgur.com/NbHpTnt.png) |
 
 #### SDK Settings 
 
-Crowdin SDK settings is floating button with additional sdk features like screenshots and realtime preview. How to set-up it you can [find here](https://github.com/crowdin/mobile-sdk-ios#advanced-features). 
+Crowdin SDK settings are a floating button with additional SDK features like screenshots and real-time preview. How to set-up it, you can [find here](https://github.com/crowdin/mobile-sdk-ios#advanced-features). 
 
 ![](https://i.imgur.com/tkx8Ntu.png)
