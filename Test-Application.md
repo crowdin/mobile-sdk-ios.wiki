@@ -1,41 +1,55 @@
-To run the example project, clone the repo, and run `pod install` from the Example directory and open `CrowdinSDK.xcworkspace`.
+### Apple's Reminders
+
+Simple clone application for apple reminders app. The original repository you can [find here](https://github.com/atticus183/AppleReminders).
+
+**Features**
+- 100% programmatic, no storyboard 
+- Realm Mobile Database for local storage 
+- Swift Package Manager to manage Realm and SwiftDate 
+- UICollectionViewDiffableDataSource and UITableViewDiffableDataSource 
+- Contacts framework to allow users to select from their contacts to assign to a reminder 
+- Developed a custom approach to reuse the view controller to view Today, Scheduled, All, Flagged, by List, and Searching reminders 
+
 
 ### Configuration
-Application is configured in *AppDelegate* file.
 
-### Test Application screens
+Application is configured for [public project](https://crowdin.com/project/applereminders). So you can just simply run it and test. To run the example project, clone the repo, and run `pod install` from the Example directory, and open `AppleReminders.xcworkspace`. In case of any troubles feel free to [open an issue](https://github.com/crowdin/mobile-sdk-ios/issues/new).
 
-#### Main
-Simple screen which has 3 labels with localized strings:
+You can found all needed configuration code in *AppDelegate* file:
 
-Simple localized string for key - "test_key", local value - "Test [BUNDLE]", crowdin value - "Test [CW]".
-Formated localized string for key - test_with_format_key, local value - "Test parameter - %@ [BUNDLE]", crowdin value - "Test parameter - %@ [CW]". Here %@ is replaced with "Parameter" string.
-Plurals localized string for key - "johns pineapples count", local value - "John has %u pineapples", crowdin value - "John has %u pineapples".
+```swift
+let crowdinProviderConfig = CrowdinProviderConfig(hashString: "972b2fc38ef7ac1fb442228106i",
+                                              sourceLanguage: "en")
+let loginConfig = try! CrowdinLoginConfig(clientId: "RSd7wgg2g5A1RRJnsfgI",
+                                      clientSecret: "fah9fUReHXlEgK8CScmo7m4F9IU3vZ8tU06PqWto",
+                                             scope: "project")
+let crowdinSDKConfig = CrowdinSDKConfig.config().with(crowdinProviderConfig: crowdinProviderConfig)
+            .with(loginConfig: loginConfig)
+            .with(settingsEnabled: true)
+            .with(realtimeUpdatesEnabled: true)
+            .with(screenshotsEnabled: true)
+CrowdinSDK.startWithConfig(crowdinSDKConfig, completion: { })
+```
 
-#### Details
-On this screen adds more standard iOS controls with test localized strings.
+### App Overview
 
-#### Menu
+As in the original application, you can create reminders, add them to groups, create location-based reminders, and so on. 
 
-Simple menu(not standard iOS component) for simple navigation across all application screens. Here listed all application screens:
+Here you can see some of the application's screenshots:
 
-- Main
-- Explorer
-- Plurals
-- Strings
-- Settings
+| Main screen | List of all reminders | List of scheduled reminders | Create new list |
+| :-------------: |:-------------:| :-----:| :----: |
+| ![](https://i.imgur.com/KDdajif.png) | ![](https://i.imgur.com/ZCiYs1c.png) | ![](https://i.imgur.com/5Lm1SPf.png) | ![](https://i.imgur.com/0GfDOf5.png) |
 
-#### Explorer
-The screen which display all files stored in applications Documents folder with a possibility to view it.
+#### Language Settings
 
-#### Plurals
-The screen which display all plurals downloaded from the Crowdin server for current locale.
+To open the language setting screen you should tap on the gear icon at bottom of the main screen.
+On this screen you can see all available localizations from the Crowdin server, supported by the current project. By clicking on items you can switch between different localizations in the app. 
 
-#### Strings
-The screen which display all strings downloaded from the Crowdin server for current locale.
+![](https://i.imgur.com/NbHpTnt.png)
 
-#### Settings
-On this screen you can see all available localization in the app. This screen has two sections. In the first section listed all local localizations. By clicking on items in the first section you can set local localization (it requires application restart).
+#### SDK Settings 
 
-In the second section listed all localizations from the Crowdin server, supported by the current project. By clicking on items in the second section you can switch between different localizations in the app.
+Crowdin SDK settings is floating button with additional sdk features like screenshots and realtime preview. How to set-up it you can [find here](https://github.com/crowdin/mobile-sdk-ios#advanced-features). 
 
+![](https://i.imgur.com/tkx8Ntu.png)
