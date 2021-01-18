@@ -1,4 +1,8 @@
-Welcome to the Crowdin iOS SDK wiki!
+Welcome to the **Crowdin iOS SDK** wiki!
+
+This wiki provides more detailed information on certain topics related to the Crowdin iOS SDK.
+
+To request adding new information please create an Issue with the `documentation` Label.
 
 ### Table of Contents
 
