@@ -7,5 +7,6 @@ To request adding new information please create an Issue with the `documentation
 ### Table of Contents
 
 * [Example Project](https://github.com/crowdin/mobile-sdk-ios/wiki/Example-Project)
+* [SDK Controls](https://github.com/crowdin/mobile-sdk-ios/wiki/SDK-Controls)
 * [CrowdinSDK Structure](https://github.com/crowdin/mobile-sdk-ios/wiki/CrowdinSDK-Structure)
 * [Localization Providers](https://github.com/crowdin/mobile-sdk-ios/wiki/Localization-Providers)
