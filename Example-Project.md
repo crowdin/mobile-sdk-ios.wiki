@@ -25,9 +25,3 @@ Here you can see some of the application's screenshots:
 | Main screen | List of all reminders | List of scheduled reminders | Create new list |
 | :-------------: |:-------------:| :-----:| :----: |
 | ![](https://i.imgur.com/KDdajif.png) | ![](https://i.imgur.com/ZCiYs1c.png) | ![](https://i.imgur.com/5Lm1SPf.png) | ![](https://i.imgur.com/0GfDOf5.png) |
-
-#### SDK Settings
-
-Crowdin SDK settings are a floating button with additional SDK features like screenshots and real-time preview. How to set-up it, you can [find here](https://github.com/crowdin/mobile-sdk-ios#advanced-features). 
-
-![](https://i.imgur.com/tkx8Ntu.png)
