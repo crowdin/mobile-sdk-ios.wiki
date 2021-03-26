@@ -1,27 +1,32 @@
-### Configuration
+# Crowdin Example
 
-Application is configured for [public project](https://crowdin.com/project/applereminders). So you can just simply run it and test. To run the example project, clone the repo, and run `pod install` from the Example directory, then open `AppleReminders.xcworkspace`.
+Crowdin iOS SDK Example project is a simple todo app that illustrates how you can use Crowdin SDK features with a real iOS app. This app's primary purpose is to show the Crowdin SDK integration process in action and test the possibilities it provides.
 
-You can find all the needed configuration code in *AppDelegate* file:
+## App Overview
 
-```swift
-let crowdinProviderConfig = CrowdinProviderConfig(hashString: "<distribution_hash>", sourceLanguage: "en")
-let loginConfig = try! CrowdinLoginConfig(clientId: "<client_id>", clientSecret: "<client_secret>", scope: "project")
-
-let crowdinSDKConfig = CrowdinSDKConfig.config().with(crowdinProviderConfig: crowdinProviderConfig)
-            .with(loginConfig: loginConfig)
-            .with(settingsEnabled: true)
-            .with(realtimeUpdatesEnabled: true)
-            .with(screenshotsEnabled: true)
-CrowdinSDK.startWithConfig(crowdinSDKConfig, completion: { })
-```
-
-### App Overview
-
-As in the original application, you can create reminders, add them to groups, create location-based reminders, and so on. 
+In the Crowdin iOS SDK Example app, you can create reminders, add them to groups, create location-based reminders, and so on.
 
 Here you can see some of the application's screenshots:
 
 | Main screen | List of all reminders | List of scheduled reminders | Create new list |
 | :-------------: |:-------------:| :-----:| :----: |
 | ![](https://i.imgur.com/KDdajif.png) | ![](https://i.imgur.com/ZCiYs1c.png) | ![](https://i.imgur.com/5Lm1SPf.png) | ![](https://i.imgur.com/0GfDOf5.png) |
+
+This Example app is based on [AppleReminders](https://github.com/atticus183/AppleReminders) project.
+
+### Configuration
+
+You can find all the needed configuration code in [*SceneDelegate.swift*](https://github.com/crowdin/mobile-sdk-ios/blob/master/Example/AppleReminders/SceneDelegate.swift) file. Fill in the following fields using your credentials and run the app.
+
+```swift
+private let distributionHash = "your_distribution_hash" // Crowdin OTA Content Delivery distribution hash
+private let sourceLanguage = "source_language" // Crowdin project source language (e.g. "en")
+    
+private let clientId = "your_client_id" // Crowdin OAuth Client ID (needed for Screenshots and Real-Time Preview features)
+private let clientSecret = "your_client_secret" // Crowdin OAuth Client Secret (needed for Screenshots and Real-Time Preview features)
+```
+
+To run the example project, clone the repo, and run `pod install` from the Example directory, then open `AppleReminders.xcworkspace`.
+
+To read more about Crowdin iOS SDK configuration read [Setup](https://github.com/crowdin/mobile-sdk-ios#setup).
+
